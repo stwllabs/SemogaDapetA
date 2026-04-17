@@ -1,0 +1,37 @@
+{
+  "os":  "Windows-11-10.0.26100-SP0",
+  "python":  "CPython 3.12.4",
+  "startedAt":  "2026-04-17T07:39:15.403582Z",
+  "program":  "e:\\Kuliah\\RM\\Research\\test.ipynb",
+  "codePath":  "e:\\Kuliah\\RM\\Research\\test.ipynb",
+  "codePathLocal":  "test.ipynb",
+  "git":  {
+    "remote":  "https://github.com/stwllabs/SemogaDapetA"
+  },
+  "email":  "annabel.aileen21@gmail.com",
+  "root":  "e:\\Kuliah\\RM\\Research",
+  "host":  "OP--33B06B",
+  "executable":  "e:\\Kuliah\\RM\\environments\\machine_learning\\Scripts\\python.exe",
+  "cpu_count":  4,
+  "cpu_count_logical":  8,
+  "gpu":  "Quadro K620",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "500105736192",
+      "used":  "20546207744"
+    }
+  },
+  "memory":  {
+    "total":  "8493039616"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "Quadro K620",
+      "architecture":  "Maxwell",
+      "uuid":  "GPU-21f83a2b-87d0-36ef-2feb-500610df8bac"
+    }
+  ],
+  "cudaVersion":  "11.4",
+  "writerId":  "p693vtufpsibrt6mom0aaccnjobz0ilj"
+}
